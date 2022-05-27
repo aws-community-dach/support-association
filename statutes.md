@@ -2,7 +2,7 @@ Satzung der AWS Community DACH
 
 # §1 Name, Sitz und Geschäftsjahr
 
-1. Der Verein führt den Namen "AWS Community DACH".
+1. Der Verein führt den Namen "Förderverein AWS Community DACH".
 2. Er soll in das Vereinsregister eingetragen werden und führt nach der Eintragung den Zusatz "e.V." im Namen.
 3. Der Vereinssitz ist XXXX. Vereinsregister: XXXX VR ????
 4. Das Geschäftsjahr des Vereins ist das Kalenderjahr.
@@ -107,19 +107,19 @@ Die Mitgliederversammlung ist das oberste Organ des Vereins. Sie ist für alle A
 # §10 Vorstand
 
 1. Der Vorstand des Vereins besteht aus mindestens vier, maximal sechs Personen: 
-a. dem ersten Vorsitzenden
-b. dem zweiten Vorsitzenden
-c. dem Kassier
-d. dem Schriftführer
-e. Beisitzern aus nicht in a-d vertretenen Ländern
+  a. dem ersten Vorsitzenden 
+  b. dem zweiten Vorsitzenden
+  c. dem Kassier
+  d. dem Schriftführer
+  e. Beisitzern aus nicht in a-d vertretenen Ländern
 
 Der Verein wird im Sinne von § 26 BGB durch zwei Mitglieder des Vorstandes, dem ersten Vorsitzenden und dem zweiten Vorsitzenden (je einzeln) vertreten. 
 
 2. Der Vorstand erledigt alle laufenden Vereinsangelegenheiten, insbesondere obliegt ihm die Verwaltung des Vereinsvermögens. Er ist für alle Aufgaben zuständig, die nicht durch die Satzung einem anderen Vereinsorgan zugewiesen sind. Er hat vor allem folgende Aufgaben:
-a. Vorbereitung und Einberufung der Mitgliederversammlung sowie Aufstellung der Tagesordnung 
-b. Ausführung der Beschlüsse der Mitgliederversammlung und des Ausschusses
-c. Vorbereitung des Haushaltsplans, Buchführung, Erstellung eines Jahresberichtes 
-d. Beschlussfassung über Aufnahme, Streichung und Ausschluss von Mitgliedern
+  a. Vorbereitung und Einberufung der Mitgliederversammlung sowie Aufstellung der Tagesordnung 
+  b. Ausführung der Beschlüsse der Mitgliederversammlung und des Ausschusses
+  c. Vorbereitung des Haushaltsplans, Buchführung, Erstellung eines Jahresberichtes 
+  d. Beschlussfassung über Aufnahme, Streichung und Ausschluss von Mitgliedern
 
 3. Der Vorstand wird von der Mitgliederversammlung in der Regel für die Dauer von zwei Jahren gewählt. Wiederwahl ist möglich. Bei vorzeitigem Ausscheiden eines Vorstandsmitglieds kann der Vorstand bis zur nächsten Mitgliederversammlung ein Ersatzmitglied kommissarisch berufen.
 4. Sollte der erste Vorsitzende und sein Stellvertreter gleichzeitig aus ihren Ämtern ausscheiden, so übernimmt der restliche Vorstand die Aufgabe innerhalb von drei Monaten eine außerordentliche Mitgliederversammlung einberufen mit dem Ziel, einen neuen Vorsitzenden und Stellvertreter zu wählen.
