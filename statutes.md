@@ -107,19 +107,19 @@ Die Mitgliederversammlung ist das oberste Organ des Vereins. Sie ist für alle A
 # §10 Vorstand
 
 1. Der Vorstand des Vereins besteht aus mindestens vier, maximal sechs Personen: 
-  a. dem ersten Vorsitzenden 
-  b. dem zweiten Vorsitzenden
-  c. dem Kassier
-  d. dem Schriftführer
-  e. Beisitzern aus nicht in a-d vertretenen Ländern
+  * dem ersten Vorsitzenden 
+  * dem zweiten Vorsitzenden
+  * dem Kassier
+  * dem Schriftführer
+  * bis zu zwei Beisitzern aus nicht in den anderen Posten vertretenen Ländern
 
 Der Verein wird im Sinne von § 26 BGB durch zwei Mitglieder des Vorstandes, dem ersten Vorsitzenden und dem zweiten Vorsitzenden (je einzeln) vertreten. 
 
 2. Der Vorstand erledigt alle laufenden Vereinsangelegenheiten, insbesondere obliegt ihm die Verwaltung des Vereinsvermögens. Er ist für alle Aufgaben zuständig, die nicht durch die Satzung einem anderen Vereinsorgan zugewiesen sind. Er hat vor allem folgende Aufgaben:
-  a. Vorbereitung und Einberufung der Mitgliederversammlung sowie Aufstellung der Tagesordnung 
-  b. Ausführung der Beschlüsse der Mitgliederversammlung und des Ausschusses
-  c. Vorbereitung des Haushaltsplans, Buchführung, Erstellung eines Jahresberichtes 
-  d. Beschlussfassung über Aufnahme, Streichung und Ausschluss von Mitgliedern
+  * Vorbereitung und Einberufung der Mitgliederversammlung sowie Aufstellung der Tagesordnung 
+  * Ausführung der Beschlüsse der Mitgliederversammlung und des Ausschusses
+  * Vorbereitung des Haushaltsplans, Buchführung, Erstellung eines Jahresberichtes 
+  * Beschlussfassung über Aufnahme, Streichung und Ausschluss von Mitgliedern
 
 3. Der Vorstand wird von der Mitgliederversammlung in der Regel für die Dauer von zwei Jahren gewählt. Wiederwahl ist möglich. Bei vorzeitigem Ausscheiden eines Vorstandsmitglieds kann der Vorstand bis zur nächsten Mitgliederversammlung ein Ersatzmitglied kommissarisch berufen.
 4. Sollte der erste Vorsitzende und sein Stellvertreter gleichzeitig aus ihren Ämtern ausscheiden, so übernimmt der restliche Vorstand die Aufgabe innerhalb von drei Monaten eine außerordentliche Mitgliederversammlung einberufen mit dem Ziel, einen neuen Vorsitzenden und Stellvertreter zu wählen.
