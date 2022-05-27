@@ -29,7 +29,7 @@ Satzung der AWS Community DACH
 
 # §3 Mitgliedschaft
 
-1. Als Mitglieder können natürliche und juristische Personen mit rebelmäßigem Aufenthalt im DACH-Raum aufgenommen werden.
+1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt im DACH-Raum aufgenommen werden.
 2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
 
 3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt. 
