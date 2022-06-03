@@ -4,8 +4,9 @@ Status: draft
 
 ## Press release
 
-###The AWS Community DACH establishes a booster club
-####The booster club enables the AWS Community DACH to provide better as well as more organized and professional support for the educational initiatives like Usergroups, Community Days and other events. 
+### The AWS Community DACH establishes a booster club
+
+#### The booster club enables the AWS Community DACH to provide better as well as more organized and professional support for the educational initiatives like Usergroups, Community Days and other events. 
 
 Munich, Stuttgart, Hamburg, Berlin, Vienna XX.XX.2022 - Several AWS Heroes, AWS Builders and AWS Usergroups leaders today announced the formation of a booster club called [Förderverein AWS Community DACH] as an umbrella and support association for the ongoing and future initiatives of the AWS Community in the German speaking countries Germany, Austria and Switzerland (D-A-CH).
 
