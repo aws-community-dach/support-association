@@ -22,7 +22,7 @@ During the founding meeting (which is the first meeting of the club) all foundin
 
 ## External FAQ
 ### Who is the target audience/who can be a member of that booster club?
-The booster club membership is open for all people driving the AWS community in the DACH region. To have a clear rule of thumb it will be all AWS Heroes, AWS Builders and AWS Usergroup leaders that are living in the DACH region. There might be some exempts from that rule that will then be discussed and decided in the club's management board.
+The booster club membership is open for all people driving the AWS community in the DACH region. To have a clear rule of thumb it will be all AWS Heroes, AWS Community Builders and AWS Usergroup leaders that are living in the DACH region. There might be some exempts from that rule that will then be discussed and decided in the club's management board.
 
 ### Is there a membership fee for the booster club?
 For the time being the membership is free of charge.  
