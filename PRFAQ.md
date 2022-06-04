@@ -28,4 +28,4 @@ The booster club membership is open for all people driving the AWS community in 
 For the time being the membership is free of charge.  
 
 ### What is the relation ship between the booster club and AWS?
-Although the purpose of the association is dedicated to the topic of AWS Cloud, there is no direct relationship with AWS or Amazon. Support by AWS is highly appreciated (e.g. sponsoring, vouchers, tickets), but AWS employees can't be members of the booster club to avoid any conflict of interest.
+Although the purpose of the association is dedicated to the topic of AWS Cloud, there is no direct relationship with AWS or Amazon. Support by AWS is highly appreciated (e.g. sponsoring, vouchers, tickets), but AWS itself and AWS employees can't be voting members of the booster club to avoid any conflict of interest.
