@@ -9,10 +9,10 @@ Satzung der AWS Community DACH
 
 # §2 Zweck des Vereins, Gemeinnützigkeit
 
-1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten auseinanderzusetzen.
+1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services (AWS) im deutschsprachigen Raum (Deutschland, Österreich, Schweiz - DACH) und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten der Cloud Services auseinanderzusetzen.
 2. Insbesondere soll der Verein
-* seinen Mitgliedern die Möglichkeit geben, ihr Wissen und ihre Erfahrungen im Rahmen des Vereins mit anderen zu teilen
-* die Zusammenarbeit mit Firmen und Hochschulen im Rahmen wissenschaftlicher Veranstaltungen und Studien zum Thema AWS und Cloud ermöglichen, um den Austausch von theoretischem Wissen und praktischen Erkenntnissen zu fördern
+* seinen Mitgliedern die Möglichkeit geben, ihr Wissen und ihre Erfahrungen im Rahmen des Vereins mit anderen zu teilen.
+* die Zusammenarbeit mit Firmen und Hochschulen im Rahmen wissenschaftlicher Veranstaltungen und Studien zum Thema AWS und Cloud ermöglichen, um den Austausch von theoretischem Wissen und praktischen Erkenntnissen zu fördern.
 * regelmäßige Vortrags- und Diskussionsveranstaltungen durchführen.
 
 3. Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts "Steuerbegünstigte Zwecke" der Abgabenordnung (§52 Abs. 2 AO 77). Die Mittel des Vereins dürfen nur für satzungsgemäße Zwecke verwendet werden.
@@ -24,7 +24,7 @@ Satzung der AWS Community DACH
 9. Für die Entscheidung über Vertragsbeginn, Vertragsinhalte und Vertragsende ist der Vorstand gem. § 26 BGB zuständig.
 10. Der Vorstand kann bei Bedarf und unter Berücksichtigung der wirtschaftlichen Verhältnisse und der Haushaltslage Aufträge über Tätigkeiten für den Verein gegen eine angemessene Vergütung oder Honorierung an Dritte vergeben.
 11. Zur Erledigung der Geschäftsführungsaufgaben und zur Führung der Geschäftsstelle ist der Vorstand ermächtigt, im Rahmen der haushaltsrechtlichen Tätigkeiten, hauptamtlich Beschäftigte für die Verwaltung anzustellen.
-12. Die arbeitsrechtliche Direktionsbefugnis hat der/die 1. Vorsitzende.
+12. Die arbeitsrechtliche Direktionsbefugnis hat die/der 1. Vorsitzende.
 
 
 # §3 Mitgliedschaft
@@ -32,7 +32,7 @@ Satzung der AWS Community DACH
 1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt im DACH-Raum aufgenommen werden.
 2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
 
-3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt. 
+3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt. 
 4. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach
 Bezahlung des ersten Jahresbeitrages ausüben.
 5. Die Mitgliedschaft endet
@@ -84,10 +84,11 @@ Die Haftung der Mitglieder der Organe, der besonderen Vertreter oder der mit der
 4. Eine Einladung zu einer Mitgliederversammlung, die über eine Änderung der Satzung beschließen soll, muß den zu ändernden und den geänderten Paragraphen im Wortlaut enthalten.
 5. Anträge zur Mitgliederversammlung können von jedem Mitglied gestellt werden. Sie müssen spätestens 1 Woche vor der Mitgliederversammlung schriftlich mit Begründung bei einem Mitglied des Vorstands eingereicht werden.
 6. Die Mitgliederversammlung wird vom / von der ersten Vorsitzenden des Vorstands, bei dessen / deren Verhinderung, von seinem / ihrem Stellvertreter geleitet. Ist keines der Vorstandsmitglieder anwesend, so bestimmt die Versammlung den Leiter mit einfacher Mehrheit der anwesenden Mitglieder.
-7. Die Mitgliederversammlung ist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig. Die Beschlussfassung erfolgt durch einfache Stimmenmehrheit. Ungültige Stimmen und Stimmenthaltungen werden nicht mitgezählt. 
+7. Die Mitgliederversammlung ist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig. Die Beschlussfassung erfolgt durch einfache Stimmenmehrheit. Ungültige Stimmen und Stimmenthaltungen werden nicht mitgezählt.
 8. Beschlüsse über Satzungsänderungen erfordern eine 2/3 Mehrheit, Beschlüsse über die Auflösung des Vereins erfordern eine 3/4 Mehrheit der anwesenden stimmberechtigten Mitglieder.
 9. Das Stimmrecht kann nur persönlich ausgeübt werden; eine Übertragung ist ausgeschlossen. Bei Stimmengleichheit ist ein Antrag abgelehnt.
 10. Die Beschlüsse der Mitgliederversammlung sind vom / von der Protokollführer/-in und vom / von der ersten Vorsitzenden, bei dessen / deren Verhinderung vom / von der stellvertretenden Vorsitzenden, zu unterschreiben.
+11. Die Mitgliederversammlung kann digital oder in präsenz durchgeführt werden. 
 
 
 # §9 Aufgaben der Mitgliederversammlung
