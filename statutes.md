@@ -31,8 +31,7 @@
 2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
 
 3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt.
-4. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach
-   Bezahlung des ersten Jahresbeitrages ausüben.
+4. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach Bezahlung des ersten Jahresbeitrages ausüben.
 5. Die Mitgliedschaft endet
 
    - bei natürlichen Personen durch deren Tod, bei anderen Mitgliedern mit deren Auflösung (Erlöschen).
