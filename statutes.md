@@ -1,10 +1,10 @@
-# Satzung der AWS Community DACH
+# Satzung des Fördervereins AWS Community DACH
 
 ## §1 Name, Sitz und Geschäftsjahr
 
 1. Der Verein führt den Namen "Förderverein AWS Community DACH".
 2. Er soll in das Vereinsregister eingetragen werden und führt nach der Eintragung den Zusatz "e.V." im Namen.
-3. Der Vereinssitz ist XXXX. Vereinsregister: XXXX VR ????
+3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR ????
 4. Das Geschäftsjahr des Vereins ist das Kalenderjahr.
 
 ## §2 Zweck des Vereins, Gemeinnützigkeit
@@ -134,8 +134,13 @@ Zur Durchführung dieser Satzung kann sich der Verein eine Geschäftsordnung, ei
 1. Die Auflösung des Vereins kann nur in einer Mitgliederversammlung beschlossen werden, bei deren Einberufung die Beschlussfassung über die Vereinsauflösung den Mitgliedern angekündigt ist.
 2. Der Beschluss über die Auflösung des Vereins bedarf der Mehrheit von 3/4 der erschienenen Mitglieder.
 3. Für den Fall der Auflösung bestellt die Mitgliederversammlung zwei Liquidatoren, die die Geschäfte des Vereins abzuwickeln haben. Falls die Mitgliederversammlung nichts anderes beschließt, sind der/die erste Vorsitzende und der/die stellvertretende Vorsitzende gemeinsam vertretungsberechtigte Liquidatoren.
-4. Bei Auflösung des Vereins fällt das Vermögen des Vereins an die XXXXX, die es unmittelbar und ausschließlich für gemeinnützige Zwecke zur Förderung XXXXXX verwenden darf.
+4. Bei Auflösung des Vereins fällt das Vermögen des Vereins zu gleichen Teilen an die:
+   - Fablab Kids des FabLab München e.V.
+   - https://www.thenewitgirls.com/
+   - XXXXX
+
+   die es unmittelbar und ausschließlich für gemeinnützige Zwecke zur Förderung des Wissens- und Erfahrungsaustausches zu technischen Themen verwenden darf.
 
 ## §14 In-Kraft-Treten
 
-Diese Satzung wurde auf der Gründungsversammlung am ??. XXXX 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht XXX mit ihrer Eintragung in das Vereinsregister in Kraft.
+Diese Satzung wurde auf der Gründungsversammlung am 21. Juli 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
