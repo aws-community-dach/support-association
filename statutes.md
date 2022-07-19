@@ -2,6 +2,7 @@
 documentclass: scrartcl
 lang: de-DE
 papersize: a4paper
+colorlinks: true
 ...
 
 # Satzung des Fördervereins AWS Community DACH
@@ -142,8 +143,8 @@ Zur Durchführung dieser Satzung kann sich der Verein eine Geschäftsordnung, ei
 3. Für den Fall der Auflösung bestellt die Mitgliederversammlung zwei Liquidatoren, die die Geschäfte des Vereins abzuwickeln haben. Falls die Mitgliederversammlung nichts anderes beschließt, sind der/die erste Vorsitzende und der/die stellvertretende Vorsitzende gemeinsam vertretungsberechtigte Liquidatoren.
 4. Bei Auflösung des Vereins fällt das Vermögen des Vereins zu gleichen Teilen an die:
 
-   - Fablab Kids des FabLab München e.V.(https://www.fablabkids.de/)
-   - The new IT Girls (https://www.thenewitgirls.com/)
+   - Fablab Kids des FabLab München e.V. ([https://www.fablabkids.de/](https://www.fablabkids.de/))
+   - The new IT Girls ([https://www.thenewitgirls.com/](https://www.thenewitgirls.com/))
 
    die es unmittelbar und ausschließlich für gemeinnützige Zwecke zur Förderung des Wissens- und Erfahrungsaustausches zu technischen Themen verwenden darf.
 
