@@ -135,12 +135,12 @@ Zur Durchführung dieser Satzung kann sich der Verein eine Geschäftsordnung, ei
 2. Der Beschluss über die Auflösung des Vereins bedarf der Mehrheit von 3/4 der erschienenen Mitglieder.
 3. Für den Fall der Auflösung bestellt die Mitgliederversammlung zwei Liquidatoren, die die Geschäfte des Vereins abzuwickeln haben. Falls die Mitgliederversammlung nichts anderes beschließt, sind der/die erste Vorsitzende und der/die stellvertretende Vorsitzende gemeinsam vertretungsberechtigte Liquidatoren.
 4. Bei Auflösung des Vereins fällt das Vermögen des Vereins zu gleichen Teilen an die:
-   - Fablab Kids des FabLab München e.V.
-   - https://www.thenewitgirls.com/
-   - XXXXX
+
+   - Fablab Kids des FabLab München e.V.(https://www.fablabkids.de/)
+   - The new IT Girls (https://www.thenewitgirls.com/)
 
    die es unmittelbar und ausschließlich für gemeinnützige Zwecke zur Förderung des Wissens- und Erfahrungsaustausches zu technischen Themen verwenden darf.
 
 ## §14 In-Kraft-Treten
 
-Diese Satzung wurde auf der Gründungsversammlung am 21. Juli 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
+Diese Satzung wurde auf der Gründungsversammlung am 20. Juli 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
