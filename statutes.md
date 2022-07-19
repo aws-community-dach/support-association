@@ -1,3 +1,9 @@
+---
+documentclass: scrartcl
+lang: de-DE
+papersize: a4paper
+...
+
 # Satzung des Fördervereins AWS Community DACH
 
 ## §1 Name, Sitz und Geschäftsjahr
