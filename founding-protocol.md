@@ -48,7 +48,7 @@ Beide Gewählten nahmen die Wahl an. Linda Mohamed übernahm als gewählte erste
 
 Vorgeschlagen und einstimmig gewählt wurden:
 
-- Schriftführer: Phillip Garbe
+- Schriftführer: Philipp Garbe
 - Kassierer: Thorsten Höger
 - Kassenprüfer: Markus Ostertag und Johannes Koch
 
