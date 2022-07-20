@@ -9,11 +9,11 @@ colorlinks: true
 
 Am 20.07.2022 fand die Gründungsversammlung online via Zoom statt. Eingeladen durch Linda Mohamed waren sieben Gründungsmitglieder anwesend, siehe [Anwesenheitsliste](#anwesenheitsliste).
 
-Linda Mohamed eröffnete die Versammlung um 07:00 Uhr, begrüßte alle Anwesenden und erläuterte den Zweck der Versammlung.
+Linda Mohamed eröffnete die Versammlung um 07:05 Uhr, begrüßte alle Anwesenden und erläuterte den Zweck der Versammlung.
 
-Auf ihren Vorschlag hin und mit dem Einverständnis aller Anwesenden wurde einstimmig Bernhard Keprt zum Versammlungsleiter und Philipp Garbe einstimmig zum Protokollführer bestellt.
+Auf ihren Vorschlag hin und mit dem Einverständnis aller Anwesenden wurde einstimmig Thorsten Höger zum Versammlungsleiter und Philipp Garbe einstimmig zum Protokollführer bestellt.
 
-Der Versammlungsleiter gab sodann folgende Tagesordnung bekannt:
+Der Versammlungsleiter gab sodann folgende Tagesordnung bekannt, die allen Teilnehmern in der Einladung mitgeteilt wurde:
 
 1. Begrüßung der Anwesenden
 2. Bestellung eines Protokollführers für die Gründungsversammlung
@@ -33,15 +33,21 @@ _Bereits erfolgt_
 
 ## TOP 3
 
-Allen Anwesend war der Satzungsentwurf bereits vor Versammlungsbeginn bekannt. Daher waren alle Anwesenden mit dem Wortlaut einverstanden und der Entwurf wurde von den
-Anwesenden einstimmig angenommen.
+Allen Anwesend war der Satzungsentwurf bereits vor Versammlungsbeginn bekannt. Daher waren alle Anwesenden mit dem Wortlaut einverstanden und der Entwurf wurde von den Anwesenden einstimmig angenommen.
 
-## TOP 4-7
+## TOP 4
 
-Vorgeschlagen und bei Enthaltung des jeweiligen Bewerbers wurden einstimmig und mittels Handzeichen gewählt:
+Vorgeschlagen und einstimmig gewählt wurden:
 
 - Vorsitzende: Linda Mohamed
 - Stellvertreter: Andreas Rütten
+
+Beide Gewählten nahmen die Wahl an. Linda Mohamed übernahm als gewählte erste Vorsitzende die Versammlungsleitung.
+
+## TOP 5 bis 7
+
+Vorgeschlagen und einstimmig gewählt wurden:
+
 - Schriftführer: Phillip Garbe
 - Kassierer: Thorsten Höger
 - Kassenprüfer: Markus Ostertag und Johannes Koch
@@ -56,7 +62,7 @@ Nach kurzer Beratung entschied sich die Versammlung einstimmig, vorerst keine Mi
 
 Zum Punkt "Verschiedenes" gab es keine weiteren Wortmeldungen.
 
-Linda sprach allen Anwesenden ihren Dank aus und beendete die Versammlung gegen 07:30 Uhr.
+Linda sprach allen Anwesenden ihren Dank aus und beendete die Versammlung gegen 07:15 Uhr.
 
 ## Anhang
 
