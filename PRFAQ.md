@@ -8,9 +8,18 @@ Status: draft
 
 #### The booster club enables the AWS Community DACH to provide better as well as more organized and professional support for the educational initiatives like Usergroups, Community Days and other events. 
 
-Munich, Stuttgart, Hamburg, Berlin, Vienna XX.XX.2022 - Several AWS Heroes, AWS Builders and AWS Usergroups leaders today announced the formation of a booster club called [Förderverein AWS Community DACH] as an umbrella and support association for the ongoing and future initiatives of the AWS Community in the German speaking countries Germany, Austria and Switzerland (D-A-CH).
+Munich, Stuttgart, Hamburg, Berlin, Vienna 24.03.2023 - Several AWS Heroes, AWS Builders and AWS Usergroups leaders today announced the formation of a booster club called [Förderverein AWS Community DACH e.V.] as an umbrella and support association for the ongoing and future initiatives of the AWS Community in the German speaking countries Germany, Austria and Switzerland (D-A-CH).
 
 The booster club will act as an incubator to organize and enable new as well as existing educational initiatives of the AWS Community DACH like AWS Usergroups, the infamous AWS Community Days DACH, AWS Community Lounge at Summits, online streaming events from the AWS re:Invent in Las Vegas and others.  
+## Pressemitteilung
+
+### Die AWS Community DACH gründet einen Förderverein
+
+#### Der Förderverein ermöglicht der AWS Community DACH eine besser organisierte und professionellere Unterstützung der Bildungsinitiativen wie UserGroups, Community Days und anderen Veranstaltungen.
+
+München, Stuttgart, Hamburg, Berlin, Wien 24.03.2023 - Mehrere AWS Heroes, AWS Builders und Leiter von AWS Benutzergruppen verkündeten heute die Gründung eines Fördervereins namens [Förderverein AWS Community DACH e.V.] als Dach- und Unterstützungsverband für die laufenden und zukünftigen Initiativen der AWS Community in den deutschsprachigen Ländern Deutschland, Österreich und Schweiz (D-A-CH).
+
+Der Förderverein wird als Inkubator fungieren, um neue sowie bestehende Bildungsinitiativen der AWS Community DACH wie AWS UserGroups, die bekannten AWS Community Days DACH, AWS Community Lounge auf AWS Summits, Online-Streaming-Events von der AWS re:Invent in Las Vegas und andere zu organisieren und zu ermöglichen.
 
 ## Internal FAQ
 ### What problem does the booster club solve?
