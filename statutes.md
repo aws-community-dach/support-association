@@ -5,18 +5,18 @@ papersize: a4paper
 colorlinks: true
 ...
 
-# Satzung des Fördervereins AWS Community DACH
+# Satzung des Fördervereins AWS Community Deutschland
 
 ## §1 Name, Sitz und Geschäftsjahr
 
-1. Der Verein führt den Namen "Förderverein AWS Community DACH".
+1. Der Verein führt den Namen "Förderverein AWS Community Deutschland".
 2. Er soll in das Vereinsregister eingetragen werden und führt nach der Eintragung den Zusatz "e.V." im Namen.
 3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR ????
 4. Das Geschäftsjahr des Vereins ist das Kalenderjahr.
 
 ## §2 Zweck des Vereins, Gemeinnützigkeit
 
-1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services (AWS) im deutschsprachigen Raum (Deutschland, Österreich, Schweiz - DACH) und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten der Cloud Services auseinanderzusetzen.
+1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services (AWS) in Deutschland und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten der Cloud Services auseinanderzusetzen.
 2. Insbesondere soll der Verein
    - seinen Mitgliedern die Möglichkeit geben, ihr Wissen und ihre Erfahrungen im Rahmen des Vereins mit anderen zu teilen.
    - die Zusammenarbeit mit Firmen und Hochschulen im Rahmen wissenschaftlicher Veranstaltungen und Studien zum Thema AWS und Cloud ermöglichen, um den Austausch von theoretischem Wissen und praktischen Erkenntnissen zu fördern.
@@ -34,7 +34,7 @@ colorlinks: true
 
 ## §3 Mitgliedschaft
 
-1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt im DACH-Raum aufgenommen werden.
+1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt in Deutschland aufgenommen werden.
 2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
 
 3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt.
@@ -112,7 +112,7 @@ Die Mitgliederversammlung ist das oberste Organ des Vereins. Sie ist für alle A
    - dem zweiten Vorsitzenden
    - dem Kassierer
    - dem Schriftführer
-   - bis zu zwei Beisitzern aus nicht in den anderen Posten vertretenen Ländern
+   - bis zu zwei Beisitzern
 
    Der Verein wird im Sinne von § 26 BGB durch zwei Mitglieder des Vorstandes, dem ersten Vorsitzenden und dem zweiten Vorsitzenden (je einzeln) vertreten.
 
@@ -150,4 +150,4 @@ Zur Durchführung dieser Satzung kann sich der Verein eine Geschäftsordnung, ei
 
 ## §14 In-Kraft-Treten
 
-Diese Satzung wurde auf der Gründungsversammlung am 20. Juli 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
+Diese Satzung wurde auf der Mitgliederversammlung am ??. Juli 2026 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft, nicht jedoch vor dem 31.12.2026 bzw. dem Ende des Geschäftsjahres 2025.
