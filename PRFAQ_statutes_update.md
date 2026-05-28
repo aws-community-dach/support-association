@@ -12,7 +12,7 @@ Munich, July 2026 - The Förderverein AWS Community Deutschland e.V. (formerly F
 
 The updated statutes reflect the association's commitment to operating within the German legal framework for non-profit organizations. By focusing on Germany, the association ensures full compliance with German charity law (Gemeinnützigkeitsrecht) and prepares for formal registration in the Munich Vereinsregister.
 
-The core mission remains unchanged: supporting the AWS Community through knowledge sharing, events like AWS Community Days and User Groups, and collaboration with universities and companies. Membership remains open to AWS Heroes, AWS Community Builders, and AWS User Group Leaders with regular residence in Germany.
+The core mission remains unchanged: supporting the AWS Community through knowledge sharing, events like AWS Community Days and User Groups, and collaboration with universities and companies. Membership remains open to participants of the AWS community programs (AWS Heroes, AWS Community Builders, AWS User Group Leaders, AWS Studen Clubs, ...) with regular residence in Germany.
 
 ## Pressemitteilung
 
@@ -24,7 +24,7 @@ München, Juli 2026 - Der Förderverein AWS Community Deutschland e.V. (vormals 
 
 Die aktualisierte Satzung unterstreicht das Bestreben des Vereins, im Rahmen des deutschen Vereins- und Gemeinnützigkeitsrechts zu agieren. Durch die Fokussierung auf Deutschland stellt der Verein die vollständige Konformität mit dem deutschen Gemeinnützigkeitsrecht sicher und bereitet die formale Eintragung im Vereinsregister beim Amtsgericht München vor.
 
-Die Kernmission bleibt unverändert: Unterstützung der AWS-Community durch Wissens- und Erfahrungsaustausch, Veranstaltungen wie AWS Community Days und User Groups sowie Kooperationen mit Hochschulen und Unternehmen. Die Mitgliedschaft steht weiterhin AWS Heroes, AWS Community Builders und AWS User Group Leaders mit regelmäßigem Aufenthalt in Deutschland offen.
+Die Kernmission bleibt unverändert: Unterstützung der AWS-Community durch Wissens- und Erfahrungsaustausch, Veranstaltungen wie AWS Community Days und User Groups sowie Kooperationen mit Hochschulen und Unternehmen. Die Mitgliedschaft steht weiterhin Teilnehmern der AWS Community Programme (AWS UserGroup Leads, AWS Community Builder, AWS Heroes, AWS Student Clubs, ...) mit regelmäßigem Aufenthalt in Deutschland offen.
 
 ## Internal FAQ
 

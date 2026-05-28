@@ -35,7 +35,7 @@ colorlinks: true
 ## §3 Mitgliedschaft
 
 1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt in Deutschland aufgenommen werden.
-2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
+2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS Community Programme (AWS UserGroup Leads, AWS Community Builder, AWS Heroes, AWS Student Clubs, ...) sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
 
 3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt.
 4. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach Bezahlung des ersten Jahresbeitrages ausüben.
