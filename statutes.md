@@ -5,18 +5,18 @@ papersize: a4paper
 colorlinks: true
 ...
 
-# Satzung des Fördervereins AWS Community DACH
+# Satzung des Fördervereins AWS Community Deutschland
 
 ## §1 Name, Sitz und Geschäftsjahr
 
-1. Der Verein führt den Namen "Förderverein AWS Community DACH".
-2. Er soll in das Vereinsregister eingetragen werden und führt nach der Eintragung den Zusatz "e.V." im Namen.
-3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR ????
+1. Der Verein führt den Namen "Förderverein AWS Community Deutschland".
+2. Er ist in das Vereinsregister eingetragen und führt den Zusatz "e.V." im Namen.
+3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR 209756
 4. Das Geschäftsjahr des Vereins ist das Kalenderjahr.
 
 ## §2 Zweck des Vereins, Gemeinnützigkeit
 
-1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services (AWS) im deutschsprachigen Raum (Deutschland, Österreich, Schweiz - DACH) und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten der Cloud Services auseinanderzusetzen.
+1. Der Verein bezweckt die Förderung der Community der Cloud-Plattform von Amazon Web Services (AWS) in Deutschland und möchte in erster Linie seine Mitglieder sowie eine breite Öffentlichkeit anregen, sich auf vielfältige Weise mit den Anwendungsmöglichkeiten der Cloud Services auseinanderzusetzen.
 2. Insbesondere soll der Verein
    - seinen Mitgliedern die Möglichkeit geben, ihr Wissen und ihre Erfahrungen im Rahmen des Vereins mit anderen zu teilen.
    - die Zusammenarbeit mit Firmen und Hochschulen im Rahmen wissenschaftlicher Veranstaltungen und Studien zum Thema AWS und Cloud ermöglichen, um den Austausch von theoretischem Wissen und praktischen Erkenntnissen zu fördern.
@@ -34,12 +34,14 @@ colorlinks: true
 
 ## §3 Mitgliedschaft
 
-1. Als Mitglieder können natürliche und juristische Personen mit regelmäßigem Aufenthalt im DACH-Raum aufgenommen werden.
-2. Juristische Personen mit Gewinnerzielungsabsicht und natürliche Personen, die nicht Teil der AWS UserGroup Leads, AWS Community Builder oder AWS Heroes sind können nur als Fördermitglied ohne Stimmrecht aufgenommen werden.
+1. Der Verein besteht aus ordentlichen Mitgliedern (mit Stimmrecht) und Fördermitgliedern (passive Mitglieder ohne Stimmrecht).
+2. Als ordentliche Mitglieder können natürliche Personen mit regelmäßigem Aufenthalt in Deutschland aufgenommen werden, die Teil der AWS Community Programme (AWS UserGroup Leads, AWS Community Builder, AWS Heroes, AWS Student Clubs, ...) sind.
+3. Als Fördermitglieder ohne Stimmrecht können natürliche und juristische Personen unabhängig von ihrem regelmäßigen Aufenthalt aufgenommen werden. Dies gilt insbesondere für juristische Personen, für Personen mit regelmäßigem Aufenthalt außerhalb Deutschlands sowie für natürliche Personen, die nicht Teil der in Ziffer 2 genannten AWS Community Programme sind.
+4. Ordentliche Mitglieder, die zum Zeitpunkt des Inkrafttretens dieser Satzungsänderung bereits Mitglied waren und ihren regelmäßigen Aufenthalt in Österreich oder der Schweiz haben, werden mit Inkrafttreten als Fördermitglieder fortgeführt; ihre Mitgliedschaft bleibt im Übrigen unberührt.
 
-3. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt.
-4. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach Bezahlung des ersten Jahresbeitrages ausüben.
-5. Die Mitgliedschaft endet
+5. Eine Aufnahme in den Verein erfolgt auf schriftlichen Antrag des Kandidaten. Über die Aufnahme entscheidet der Vorstand durch einfache Stimmenmehrheit. Der Beschluß wird dem Antragsteller schriftlich mitgeteilt.
+6. Die Ausübung der Mitgliedsrechte ist von der pünktlichen Zahlung der Mitgliedsbeiträge abhängig. Neumitglieder können ihre Mitgliedsrechte erst nach Bezahlung des ersten Jahresbeitrages ausüben.
+7. Die Mitgliedschaft endet
 
    - bei natürlichen Personen durch deren Tod, bei anderen Mitgliedern mit deren Auflösung (Erlöschen).
    - nach schriftlicher Kündigung eines Mitglieds zum Ende des Kalenderjahres. Die Kündigung muß mindestens einen Monat vor dem Kündigungszeitpunkt schriftlich beim Verein eingegangen sein.
@@ -47,7 +49,7 @@ colorlinks: true
    - bei Mitgliedern, die sich trotz schriftlicher Mahnung mit der Zahlung der Mitgliedsbeiträge in Verzug befinden, durch Beschluß des Vorstandes. Bevor
      dieser ergeht, ist das Mitglied anzuhören.
 
-6. Mit Beendigung der Mitgliedschaft erlöschen alle Ansprüche aus dem Mitgliedschaftsverhältnis.
+8. Mit Beendigung der Mitgliedschaft erlöschen alle Ansprüche aus dem Mitgliedschaftsverhältnis.
 
 ## §4 Rechte und Pflichten der Mitglieder
 
@@ -106,13 +108,12 @@ Die Mitgliederversammlung ist das oberste Organ des Vereins. Sie ist für alle A
 
 ## §10 Vorstand
 
-1. Der Vorstand des Vereins besteht aus mindestens vier, maximal sechs Personen:
+1. Der Vorstand des Vereins besteht aus vier Personen:
 
    - dem ersten Vorsitzenden
    - dem zweiten Vorsitzenden
    - dem Kassierer
    - dem Schriftführer
-   - bis zu zwei Beisitzern aus nicht in den anderen Posten vertretenen Ländern
 
    Der Verein wird im Sinne von § 26 BGB durch zwei Mitglieder des Vorstandes, dem ersten Vorsitzenden und dem zweiten Vorsitzenden (je einzeln) vertreten.
 
@@ -150,4 +151,4 @@ Zur Durchführung dieser Satzung kann sich der Verein eine Geschäftsordnung, ei
 
 ## §14 In-Kraft-Treten
 
-Diese Satzung wurde auf der Gründungsversammlung am 20. Juli 2022 beschlossen. Sie tritt nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
+Diese Satzung wurde auf der Gründungsversammlung am 20. Juli 2022 beschlossen und auf der Mitgliederversammlung am 17. Juli 2026 geändert. Die Änderungen treten nach Prüfung durch das Amtsgericht München mit ihrer Eintragung in das Vereinsregister in Kraft.
