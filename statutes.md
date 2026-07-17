@@ -11,7 +11,7 @@ colorlinks: true
 
 1. Der Verein führt den Namen "Förderverein AWS Community Deutschland".
 2. Er ist in das Vereinsregister eingetragen und führt den Zusatz "e.V." im Namen.
-3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR ????
+3. Der Vereinssitz ist München. Vereinsregister: Amtsgericht München VR 209756
 4. Das Geschäftsjahr des Vereins ist das Kalenderjahr.
 
 ## §2 Zweck des Vereins, Gemeinnützigkeit
